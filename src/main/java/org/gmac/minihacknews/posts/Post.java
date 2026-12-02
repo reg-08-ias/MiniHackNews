@@ -1,12 +1,21 @@
-package org.gmac.minihacknews.model;
+package org.gmac.minihacknews.posts;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.Id;
 
 import java.util.UUID;
 
-public class NewsContent {
+@Entity
+public class Post {
+
+    @Id
     private UUID id;
     private String content;
 
-    public NewsContent(UUID id, String content) {
+    public Post() {
+    }
+    public Post(UUID id, String content) {
         this.id = id;
         this.content = content;
     }
